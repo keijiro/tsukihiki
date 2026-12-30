@@ -2,6 +2,8 @@
 
 ![月曳き。月の浮かぶ入り江と松の岩礁](unity/Docs/Title.jpg)
 
+[YouTube で観る](https://www.youtube.com/watch?v=BR8YN6IY5os)
+
 暗い入り江に暮らす人々が月に綱を掛け、声を合わせて曳き始める。
 月はみんなの唄を覚え、潮はやがて町の屋根を越える。
 
